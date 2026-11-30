@@ -65,7 +65,6 @@ CS / AI student building campus products, ML experiments, and simulation & data 
 <summary>更多公开仓库</summary>
 
 - [machine-learning-workshop](https://github.com/MIKE-He-525/machine-learning-workshop) — ML LAB2–LAB11 实验集 / Machine learning lab series
-- [caliber-first-data-pipeline](https://github.com/MIKE-He-525/caliber-first-data-pipeline) — 口径先行的数据建模流 / Caliber-first data modeling pipeline
 
 </details>
 
