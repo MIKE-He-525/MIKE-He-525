@@ -16,6 +16,7 @@
 - **空间与面板数据**：清洗无人机与网格流行病数据，做成可复核的统计与看板
 - **校园产品**：在 [Verity AI](https://verityai.cn/) 牵头设计 [会同里](https://huitongli.cn/) 和 [BNBU Sports](https://bnbusports.cn/)
 - **从零实现与搜索**：纯 NumPy Transformer，以及带 Elo 评测的国际象棋搜索
+- **RAG 安全**：在提示注入场景下做约束证据恢复（SafeRecover），并用 E0–E7 对照
 
 ## 💼 Experience
 
@@ -35,6 +36,7 @@
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [multi-agent-evidence-recovery](https://github.com/MIKE-He-525/multi-agent-evidence-recovery) | SafeRecover：在提示注入下为 RAG 过滤并恢复证据，经 Planner、Recovery、Auditor 与 Writer 生成答案，并对照 E0–E7 | Python · RAG |
 | [yuecheng-drone-flight-viz](https://github.com/MIKE-He-525/yuecheng-drone-flight-viz) | 越城区无人机飞行数据清洗、300DPI 静态图与 HTML 交互看板（嘉驰实习） | Python · Leaflet · MapLibre |
 | 湾区 I-880 交通仿真与 PeMS 校准 | SUMO 走廊仿真并对齐实测；检验日 GEH&lt;5 站点约 86%（139/162），达到验收门槛 | SUMO · Python |
 | [transformer-from-scratch](https://github.com/MIKE-He-525/transformer-from-scratch) | 纯 NumPy 手写 Transformer，含完整前向与反向，用于航班票价回归 | NumPy · Transformer |
