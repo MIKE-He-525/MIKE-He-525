@@ -14,13 +14,13 @@
 
 - **仿真与校准**：用 SUMO 做湾区高速走廊仿真，并对齐 PeMS 实测
 - **空间与面板数据**：清洗无人机与网格流行病数据，做成可复核的统计与看板
-- **校园产品**：在 Verity AI 牵头设计会同里和 BNBU Sports
+- **校园产品**：在 [Verity AI](https://verityai.cn/) 牵头设计 [会同里](https://huitongli.cn/) 和 [BNBU Sports](https://bnbusports.cn/)
 - **从零实现与搜索**：纯 NumPy Transformer，以及带 Elo 评测的国际象棋搜索
 
 ## 💼 Experience
 
-**珠海澄序智能科技（Verity AI）** · 联合创始人 · 2026.03–至今  
-面向业务现场提供前线部署工程（FDE）。牵头设计会同里校园生活平台（课表与待办、活动社团、校友交流、校园 3D 地图等），以及 BNBU Sports（运动记录与学期进度，手机 App 已开放内测，日活超过两千）。
+**[珠海澄序智能科技（Verity AI）](https://verityai.cn/)** · 联合创始人 · 2026.03–至今  
+面向业务现场提供前线部署工程（FDE）。牵头设计 [会同里](https://huitongli.cn/) 校园生活平台（课表与待办、活动社团、校友交流、校园 3D 地图等），以及 [BNBU Sports](https://bnbusports.cn/)（运动记录与学期进度，手机 App 已开放内测，日活超过两千）。
 
 **嘉驰国际** · 数据分析助理实习 · 2026.07–2026.08  
 越城区无人机多表清洗与空间看板；人服 A 股 28 套估值方法回测，并迭代业务分拆 SOTP；用 Payload CMS 3 与 Next.js 完成营销站改造，打通中英站点与线索留资。
